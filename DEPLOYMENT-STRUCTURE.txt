@@ -12,3 +12,16 @@ Favicon-Dateien (im Root):
 
 WICHTIG: Alte Dateien favicon.ico / favicon.png / favicon-NxN.png vom
 Hosting löschen, falls sie beim Deployment nicht automatisch entfernt werden.
+
+Die Dateien in assets/ einschließlich der Unterordner fonts/, icons/ und js/
+werden von den Seiten gemeinsam genutzt. Beim Hochladen die Ordnerstruktur
+beibehalten. Die Website benötigt auf dem Server keine Build-Werkzeuge.
+
+Wenn neue Tailwind-Klassen hinzukommen, im Projektordner neu erstellen:
+npx tailwindcss@3.4.17 --content "./index.html,./pages/**/*.html,./assets/js/*.js" --minify -o ./assets/tailwind.css
+
+Schriftarten: Manrope und Playfair Display (SIL OFL, siehe assets/fonts/).
+Die drei Kontaktsymbole stammen aus den bisherigen Flaticon-Quellen:
+https://cdn-icons-png.flaticon.com/512/733/733585.png
+https://cdn-icons-png.flaticon.com/512/561/561127.png
+https://cdn-icons-png.flaticon.com/512/2111/2111463.png

@@ -2,17 +2,13 @@
 
 <html lang="de">
 <head>
-
-
-
-
+<meta charset="utf-8"/>
 
 <link rel="icon" type="image/png" sizes="48x48" href="../google-favicon-48x48.png?v=20261013-neu">
 <link rel="icon" type="image/png" sizes="192x192" href="../google-favicon-192x192.png?v=20261013-neu">
 <link rel="shortcut icon" type="image/x-icon" href="../google-favicon.ico?v=20261013-neu">
 <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png?v=20261013-clear">
 <link rel="manifest" href="../site.webmanifest?v=20261013-clear">
-<meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Webdesign in Deutschland – Städte &amp; Standorte | Waheb Site</title>
 <meta content="Webdesign und WordPress-Website erstellen lassen: Finden Sie lokale Informationen zu Website-Erstellung und SEO für Berlin, Hamburg, München, Köln und weitere Städte." name="description"/>
@@ -23,377 +19,19 @@
 <meta content="Webdesign und WordPress-Website erstellen lassen: Finden Sie lokale Informationen zu Website-Erstellung und SEO für Berlin, Hamburg, München, Köln und weitere Städte." property="og:description"/>
 <meta content="https://waheb-site.de/pages/standorte.html" property="og:url"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Standorte","description":"Alle Standorte von WahebSite im Überblick.","url":"https://waheb-site.de/pages/standorte.html"}</script>
-<script src="https://cdn.tailwindcss.com"></script>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
-<style>
-    html { scroll-behavior: smooth; }
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/locations.css">
+<link rel="stylesheet" href="../assets/tailwind.css">
 
-    :root {
-      --bg: #f7f5f1;
-      --surface: rgba(255,255,255,0.82);
-      --surface-strong: #ffffff;
-      --text: #111827;
-      --muted: #5b6472;
-      --border: rgba(17,24,39,.10);
-      --accent: #38bdf8;
-      --accent-dark: #0ea5e9;
-      --accent-soft: rgba(56,189,248,.12);
-      --shadow: 0 20px 60px rgba(17,24,39,.08);
-    }
-
-    body {
-      background: var(--bg);
-      color: var(--text);
-      overflow-x: hidden;
-      font-family: 'Playfair Display', serif;
-      position: relative;
-    }
-
-    body::before {
-      content: "";
-      position: fixed;
-      inset: 0;
-      background:
-        radial-gradient(circle at 12% 16%, rgba(56,189,248,.10), transparent 24%),
-        radial-gradient(circle at 86% 10%, rgba(17,24,39,.05), transparent 28%),
-        radial-gradient(circle at 50% 92%, rgba(56,189,248,.08), transparent 28%);
-      z-index: -2;
-      pointer-events: none;
-    }
-
-    body::after {
-      content: "";
-      position: fixed;
-      inset: 0;
-      background-image:
-        linear-gradient(rgba(17,24,39,0.03) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(17,24,39,0.03) 1px, transparent 1px);
-      background-size: 38px 38px;
-      z-index: -1;
-      pointer-events: none;
-    }
-
-    .glass {
-      background: linear-gradient(180deg, rgba(255,255,255,0.92), rgba(240,249,255,0.88));
-      backdrop-filter: blur(14px);
-      border: 1px solid rgba(56,189,248,0.22);
-      box-shadow: 0 18px 46px rgba(14,165,233,0.12);
-    }
-
-    .nav-link {
-      position: relative;
-      transition: .3s;
-      color: rgba(17,24,39,.85);
-    }
-
-    .nav-link::after {
-      content: "";
-      position: absolute;
-      left: 0;
-      bottom: -6px;
-      width: 0;
-      height: 2px;
-      background: linear-gradient(to right, var(--accent), var(--accent-dark));
-      transition: .3s;
-    }
-
-    .nav-link:hover, .nav-link.active { color: var(--text); }
-    .nav-link:hover::after, .nav-link.active::after { width: 100%; }
-
-    .btn-primary {
-      background: linear-gradient(90deg, var(--accent), var(--accent-dark));
-      color: #ffffff;
-      font-weight: 800;
-      transition: .3s;
-      box-shadow: 0 12px 28px rgba(14,165,233,.24);
-    }
-
-    .btn-primary:hover {
-      transform: translateY(-2px) scale(1.02);
-      box-shadow: 0 16px 34px rgba(14,165,233,.28);
-    }
-
-    .btn-secondary {
-      transition: .3s;
-      color: var(--text);
-    }
-
-    .btn-secondary:hover {
-      background: rgba(17,24,39,0.04);
-      transform: translateY(-2px);
-    }
-
-    header img, footer img {
-      filter: drop-shadow(0 6px 18px rgba(56,189,248,.18));
-    }
-
-    .logo-wrap {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-    }
-
-    .logo-wrap img {
-      height: 40px;
-      width: auto;
-      object-fit: contain;
-      display: block;
-      margin: 0;
-      padding: 0;
-    }
-
-    .logo-brand {
-      font-family: 'Playfair Display', serif;
-      display: inline-flex;
-      align-items: center;
-      line-height: 1;
-      font-weight: 800;
-      letter-spacing: 0.2px;
-      font-size: 1.6rem;
-      transition: transform .35s ease;
-      margin: 0;
-      padding: 0;
-    }
-
-    .logo-waheb {
-      color: #111827;
-      transition: all .35s ease;
-    }
-
-    .logo-site {
-      margin-left: 2px;
-      background: linear-gradient(90deg, #0ea5e9, #38bdf8);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      filter: drop-shadow(0 0 8px rgba(56,189,248,.18));
-      transition: all .35s ease;
-    }
-
-    .logo-wrap:hover .logo-brand {
-      transform: translateY(-1px);
-    }
-
-    .logo-wrap:hover .logo-waheb {
-      color: #000000;
-      text-shadow: 0 0 1px rgba(0,0,0,0.08);
-    }
-
-    .logo-wrap:hover .logo-site {
-      filter: drop-shadow(0 0 14px rgba(56,189,248,.40));
-      transform: scale(1.04);
-    }
-
-    .hero-card {
-      position: relative;
-      overflow: hidden;
-      border-radius: 30px;
-      border: 1px solid rgba(56,189,248,.20);
-      background: linear-gradient(180deg, rgba(255,255,255,0.96), rgba(239,249,255,0.98));
-      box-shadow: 0 25px 80px rgba(17,24,39,0.12), 0 0 40px rgba(56,189,248,0.16);
-    }
-
-    .window-header {
-      display: flex;
-      gap: 10px;
-      align-items: center;
-      padding: 18px 22px;
-      border-bottom: 1px solid rgba(17,24,39,0.08);
-      background: rgba(255,255,255,.75);
-    }
-
-    .dot {
-      width: 12px;
-      height: 12px;
-      border-radius: 999px;
-      display: inline-block;
-    }
-
-    .dot.red { background: #ef4444; }
-    .dot.yellow { background: #f59e0b; }
-    .dot.green { background: #22c55e; }
-
-    .code-body {
-      padding: 24px;
-      font-family: Consolas, Monaco, 'Courier New', monospace;
-      font-size: 22px;
-      line-height: 2;
-      color: #111827;
-      min-height: 300px;
-      text-align: left;
-      direction: ltr;
-    }
-
-    .line-static { color: #374151; }
-    .indent-1 { padding-left: 22px; }
-    .indent-2 { padding-left: 44px; }
-    .code-key { color: var(--accent-dark); }
-    .code-value { color: #111827; font-weight: 700; }
-    .code-bracket { color: #6b7280; }
-
-    .typing-cursor {
-      display: inline-block;
-      width: 10px;
-      height: 1.1em;
-      margin-left: 4px;
-      border-radius: 4px;
-      background: var(--accent);
-      box-shadow: 0 0 16px rgba(56,189,248,0.45);
-      animation: blinkCursor .9s infinite;
-      vertical-align: middle;
-    }
-
-    @keyframes blinkCursor {
-      0%, 48% { opacity: 1; }
-      49%, 100% { opacity: .18; }
-    }
-
-    .section-card {
-      transition: .35s ease;
-      border-color: rgba(56,189,248,0.18) !important;
-      box-shadow: 0 14px 36px rgba(14,165,233,0.08);
-    }
-
-    .section-card:hover {
-      transform: translateY(-6px);
-      border-color: rgba(14,165,233,.34) !important;
-      box-shadow: 0 20px 44px rgba(14,165,233,.16);
-    }
-
-    .project-art {
-      height: 260px;
-      border-radius: 20px 20px 0 0;
-      overflow: hidden;
-      position: relative;
-      background: #f3f4f6;
-    }
-
-    .project-art img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    .feature-icon, .service-icon {
-      width: 3.5rem;
-      height: 3.5rem;
-      border-radius: 1.2rem;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      background: linear-gradient(180deg, rgba(224,242,254,.96), rgba(186,230,253,.72));
-      color: #0284c7;
-      border: 1px solid rgba(56,189,248,.24);
-      box-shadow: 0 10px 24px rgba(14,165,233,.12);
-      font-size: 1.5rem;
-    }
-
-    .fade-up {
-      opacity: 0;
-      transform: translateY(34px);
-      transition: opacity .8s ease, transform .8s ease;
-    }
-
-    .show {
-      opacity: 1 !important;
-      transform: translateY(0) !important;
-    }
-
-    .contact-input {
-      width: 100%;
-      border-radius: 18px;
-      border: 1px solid rgba(17,24,39,.10);
-      background: rgba(255,255,255,.85);
-      padding: 14px 18px;
-      color: var(--text);
-      outline: none;
-      transition: .25s;
-    }
-
-    .contact-input:focus {
-      border-color: rgba(14,165,233,.62);
-      box-shadow: 0 0 0 4px rgba(56,189,248,.18);
-      background: #ffffff;
-    }
-
-    .journey-step {
-      position: relative;
-      padding-left: 2rem;
-    }
-
-    .journey-step::before {
-      content: "";
-      position: absolute;
-      left: 0;
-      top: .8rem;
-      width: 14px;
-      height: 14px;
-      border-radius: 999px;
-      background: var(--accent);
-      box-shadow: 0 0 0 8px rgba(56,189,248,.10);
-    }
-
-    .journey-step::after {
-      content: "";
-      position: absolute;
-      left: 6px;
-      top: 2.2rem;
-      bottom: -2rem;
-      width: 2px;
-      background: linear-gradient(to bottom, rgba(56,189,248,.50), transparent);
-    }
-
-    .journey-step:last-child::after { display: none; }
-
-    @media (max-width: 900px) {
-      .desktop-nav { display: none; }
-      .mobile-nav-button { display: inline-flex; }
-    }
-
-    @media (min-width: 901px) {
-      .mobile-nav-button,
-      .mobile-menu { display: none !important; }
-    }
-
-    @media (max-width: 768px) {
-      .code-body {
-        font-size: 16px;
-        min-height: 240px;
-      }
-
-      .indent-1 { padding-left: 16px; }
-      .indent-2 { padding-left: 30px; }
-
-      .logo-wrap {
-        gap: 3px;
-      }
-
-      .logo-wrap img {
-        height: 34px;
-      }
-
-      .logo-brand {
-        font-size: 1.2rem;
-      }
-
-      .logo-site {
-        margin-left: 1px;
-      }
-    }
-  
-
-    .breadcrumb-pill { background: rgba(255,255,255,.78); border:1px solid rgba(17,24,39,.08); backdrop-filter: blur(8px); }
-    .faq-item summary { cursor:pointer; list-style:none; }
-    .faq-item summary::-webkit-details-marker { display:none; }
-    .faq-item[open] { box-shadow: 0 20px 40px rgba(17,24,39,.06); }
-    .city-chip:hover { transform: translateY(-2px); }
-    
-    .standorte-accordion summary::-webkit-details-marker { display: none; }
-    .standorte-accordion[open] .standorte-chevron { transform: rotate(180deg); }
-</style>
-<meta content="summary" name="twitter:card"/><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"WahebSite","url":"https://waheb-site.de/","inLanguage":"de-DE"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://waheb-site.de/"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Arbeitet WahebSite nur lokal oder deutschlandweit?","acceptedAnswer":{"@type":"Answer","text":"WahebSite ist deutschlandweit ausgerichtet. Neben der zentralen Startseite können zusätzliche Standortseiten helfen, Leistungen regional verständlich zu präsentieren."}},{"@type":"Question","name":"Was ist bei SEO-Landingpages für Städte wichtig?","acceptedAnswer":{"@type":"Answer","text":"Wichtig sind echte Relevanz, klare Nutzerführung, eigenständige Inhalte und saubere interne Verlinkung. Reine Kopien mit ausgetauschtem Ortsnamen sind langfristig deutlich schwächer."}},{"@type":"Question","name":"Ist eine neue Website automatisch suchmaschinenoptimiert?","acceptedAnswer":{"@type":"Answer","text":"Nicht automatisch. Design, Technik, Struktur, Inhalte und lokale Signale sollten gemeinsam aufgebaut werden, damit die Website nicht nur modern aussieht, sondern auch besser gefunden werden kann."}}]}</script><meta content="Waheb Site" property="og:site_name"/><meta content="de_DE" property="og:locale"/><meta content="Webdesign in Deutschland – Städte &amp; Standorte | Waheb Site" name="twitter:title"/><meta content="Webdesign und WordPress-Website erstellen lassen: Finden Sie lokale Informationen zu Website-Erstellung und SEO für Berlin, Hamburg, München, Köln und weitere Städte." name="twitter:description"/></head>
+<meta content="summary" name="twitter:card"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"WahebSite","url":"https://waheb-site.de/","inLanguage":"de-DE"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Startseite","item":"https://waheb-site.de/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Arbeitet WahebSite nur lokal oder deutschlandweit?","acceptedAnswer":{"@type":"Answer","text":"WahebSite ist deutschlandweit ausgerichtet. Neben der zentralen Startseite können zusätzliche Standortseiten helfen, Leistungen regional verständlich zu präsentieren."}},{"@type":"Question","name":"Was ist bei SEO-Landingpages für Städte wichtig?","acceptedAnswer":{"@type":"Answer","text":"Wichtig sind echte Relevanz, klare Nutzerführung, eigenständige Inhalte und saubere interne Verlinkung. Reine Kopien mit ausgetauschtem Ortsnamen sind langfristig deutlich schwächer."}},{"@type":"Question","name":"Ist eine neue Website automatisch suchmaschinenoptimiert?","acceptedAnswer":{"@type":"Answer","text":"Nicht automatisch. Design, Technik, Struktur, Inhalte und lokale Signale sollten gemeinsam aufgebaut werden, damit die Website nicht nur modern aussieht, sondern auch besser gefunden werden kann."}}]}</script>
+<meta content="Waheb Site" property="og:site_name"/>
+<meta content="de_DE" property="og:locale"/>
+<meta content="Webdesign in Deutschland – Städte &amp; Standorte | Waheb Site" name="twitter:title"/>
+<meta content="Webdesign und WordPress-Website erstellen lassen: Finden Sie lokale Informationen zu Website-Erstellung und SEO für Berlin, Hamburg, München, Köln und weitere Städte." name="twitter:description"/>
+</head>
 <body>
 <header class="sticky top-0 z-50 border-b border-black/10 bg-white/75 backdrop-blur-xl">
 <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
@@ -786,21 +424,21 @@
 </div>
 </div>
 <a class="flex items-center gap-4 rounded-2xl border border-white/10 bg-white/10 p-4 transition hover:-translate-y-1 hover:bg-white/15 hover:shadow-lg" href="https://wa.me/+4915213873166" rel="noreferrer" target="_blank">
-<img alt="WhatsApp Icon" class="h-12 w-12 rounded-2xl object-contain bg-white p-2 shadow-sm" src="https://cdn-icons-png.flaticon.com/512/733/733585.png"/>
+<img alt="WhatsApp Icon" class="h-12 w-12 rounded-2xl object-contain bg-white p-2 shadow-sm" src="../assets/icons/whatsapp.png"/>
 <div>
 <p class="text-sm font-semibold" style="color:rgba(255,255,255,0.65);">WhatsApp</p>
 <p class="text-sm font-bold" style="color:#7dd3fc;">+49 1521 3873166</p>
 </div>
 </a>
 <a class="flex items-center gap-4 rounded-2xl border border-white/10 bg-white/10 p-4 transition hover:-translate-y-1 hover:bg-white/15 hover:shadow-lg" href="mailto:wahebwahbe100@gmail.com">
-<img alt="Email Icon" class="h-12 w-12 rounded-2xl object-contain bg-white p-2 shadow-sm" src="https://cdn-icons-png.flaticon.com/512/561/561127.png"/>
+<img alt="Email Icon" class="h-12 w-12 rounded-2xl object-contain bg-white p-2 shadow-sm" src="../assets/icons/email.png"/>
 <div>
 <p class="text-sm font-semibold" style="color:rgba(255,255,255,0.65);">E-Mail</p>
 <p class="text-sm font-bold break-all" style="color:#7dd3fc;">wahebwahbe100@gmail.com</p>
 </div>
 </a>
 <a class="flex items-center gap-4 rounded-2xl border border-white/10 bg-white/10 p-4 transition hover:-translate-y-1 hover:bg-white/15 hover:shadow-lg" href="https://www.instagram.com/_laxl7/" rel="noreferrer" target="_blank">
-<img alt="Instagram Icon" class="h-12 w-12 rounded-2xl object-contain bg-white p-2 shadow-sm" src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png"/>
+<img alt="Instagram Icon" class="h-12 w-12 rounded-2xl object-contain bg-white p-2 shadow-sm" src="../assets/icons/instagram.png"/>
 <div>
 <p class="text-sm font-semibold" style="color:rgba(255,255,255,0.65);">Instagram</p>
 <p class="text-sm font-bold" style="color:#7dd3fc;">@_laxl7</p>
