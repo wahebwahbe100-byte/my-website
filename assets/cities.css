@@ -1,0 +1,190 @@
+/* Stadtseiten */
+body.waheb-city-page #home .sakalli-hero-title {
+  max-width: min(1060px, 96vw);
+}
+body.waheb-city-page #home .sakalli-hero-title .city-name-line {
+  display: inline-block;
+  font-size: clamp(2.65rem, 6.2vw, 6.55rem);
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+body.waheb-city-page #home .seo-h1-prefix {
+  color: #a5b4fc;
+}
+body.waheb-city-page .seo-city-links a {
+  background: rgba(107, 92, 190, 0.13);
+  border-color: rgba(168, 162, 255, 0.22);
+  color: #dddafe;
+}
+body.waheb-city-page .seo-city-links a:hover {
+  background: rgba(107, 92, 190, 0.3);
+  color: white;
+}
+body.waheb-city-page #seo-city-directory {
+  background: rgba(14, 16, 43, 0.7) !important;
+  border-color: rgba(146, 132, 250, 0.25) !important;
+  color: #f4f4ff !important;
+}
+body.waheb-city-page #seo-city-directory p {
+  color: #c1c6db !important;
+}
+body.waheb-city-page #seo-city-directory a:not(.seo-city-links a) {
+  color: #d7d4ff !important;
+}
+.city-details {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(65px, 8vw, 110px) 22px;
+  background:
+    radial-gradient(
+      circle at 100% 0%,
+      rgba(114, 88, 255, 0.14),
+      transparent 35%
+    ),
+    linear-gradient(160deg, #10112c, #090a1b);
+  border-top: 1px solid rgba(175, 161, 255, 0.12);
+  border-bottom: 1px solid rgba(175, 161, 255, 0.14);
+  color: #edefff;
+}
+.city-details .city-layout {
+  max-width: 1152px;
+  margin: 0 auto;
+}
+.city-details .city-eyebrow {
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  color: #aa9dff;
+}
+.city-details .city-title {
+  font-size: clamp(2rem, 4vw, 3.6rem);
+  line-height: 1.16;
+  letter-spacing: -0.04em;
+  font-weight: 800;
+  max-width: 950px;
+  margin: 18px 0 24px;
+  color: white;
+}
+.city-details p {
+  color: #bec4df;
+  line-height: 1.9;
+  font-size: 1.04rem;
+  margin: 14px 0;
+}
+.city-details .city-intro {
+  max-width: 980px;
+}
+.city-details .city-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 36px;
+}
+.city-details .city-card {
+  border: 1px solid rgba(174, 169, 255, 0.19);
+  background: linear-gradient(
+    130deg,
+    rgba(43, 43, 90, 0.67),
+    rgba(18, 20, 50, 0.82)
+  );
+  box-shadow: 0 13px 38px rgba(0, 0, 0, 0.15);
+  padding: 25px 27px;
+  border-radius: 24px;
+}
+.city-details .city-card h3 {
+  color: #eceaff;
+  font-weight: 750;
+  font-size: 1.18rem;
+  margin: 0 0 12px;
+}
+.city-details .city-card p {
+  font-size: 0.97rem;
+  margin: 8px 0 0;
+}
+.city-details .city-subtitle {
+  font-size: clamp(1.65rem, 3vw, 2.25rem);
+  font-weight: 750;
+  color: #fff;
+  margin: 55px 0 18px;
+  letter-spacing: -0.035em;
+}
+.city-details .city-guide h3 {
+  font-size: 1.2rem;
+  color: #eceaff;
+  font-weight: 700;
+  margin: 30px 0 8px;
+}
+.city-details .city-guide p {
+  max-width: 1000px;
+}
+.city-details .city-faq {
+  display: grid;
+  gap: 14px;
+  max-width: 1050px;
+}
+.city-details .city-faq details {
+  padding: 21px 25px;
+  border-radius: 19px;
+  border: 1px solid rgba(160, 152, 245, 0.23);
+  background: rgba(28, 29, 70, 0.6);
+}
+.city-details .city-faq summary {
+  font-size: 1.04rem;
+  line-height: 1.55;
+  font-weight: 700;
+  color: #e8e7ff;
+  cursor: pointer;
+}
+.city-details .city-faq p {
+  margin: 12px 0 0;
+  font-size: 0.96rem;
+}
+.city-details .city-actions {
+  margin: 32px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: center;
+}
+.city-details .city-actions a {
+  text-decoration: none;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 13px 22px;
+  border-radius: 14px;
+  border: 1px solid rgba(183, 178, 255, 0.4);
+  color: #fff;
+  font-weight: 800;
+  background: linear-gradient(95deg, #7169e9, #3c72dc);
+}
+.city-details .city-actions a.secondary {
+  background: rgba(255, 255, 255, 0.06);
+}
+.city-details .city-breadcrumb {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+  font-size: 0.82rem;
+  color: #b9c3df;
+  margin: 0 0 25px;
+}
+.city-details .city-breadcrumb a {
+  color: #b9c3df;
+  text-decoration: underline;
+}
+@media (max-width: 730px) {
+  .city-details .city-grid {
+    grid-template-columns: 1fr;
+  }
+  .city-details .city-card {
+    padding: 22px;
+  }
+  .city-details {
+    padding-inline: 16px;
+  }
+  body.waheb-city-page #home .sakalli-hero-title .city-name-line {
+    font-size: clamp(2.35rem, 10vw, 3.5rem);
+  }
+}
